@@ -1,0 +1,82 @@
+{% include "header.html" %}
+<!-- Hero -->
+    <section class="bg-invert text-white text-center py-5 mt-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold cascadiaCode">Bienvenido a {{ web_name }}</h1>
+            <p class="lead p-3 cascadiaCode" id="slogan" style="height: 20px;"></p>
+        </div>
+    </section>
+
+    <!-- Funciones principales -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">📅 Programaciones</h5>
+                            <p class="card-text">Organiza reuniones, salidas y campamentos fácilmente.</p>
+                        </div>
+                        <a href="modules/schedules" class="btn btn-invert">Programar</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">🎯 Actividades</h5>
+                            <p class="card-text">Consulta actividades desde nuestra base de datos</p>
+                        </div>
+                        <a href="modules/activities" class="btn btn-invert">Consultar</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">👥 Grupos</h5>
+                            <p class="card-text">Gestiona tu grupo, ramas, responsables y educandos.</p>
+                        </div>
+                        <a href="modules/groups" class="btn btn-invert">Ver grupos</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 mt-3">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">🏕️ Lugares de Campamento</h5>
+                            <p class="card-text">Consulta localizaciones y datos de campamentos.</p>
+                        </div>
+                        <a href="modules/places" class="btn btn-invert">Explorar</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">📊 Progreso personal</h5>
+                            <p class="card-text">Realiza el seguimiento del progreso personal de cada educando.</p>
+                        </div>
+                        <a href="modules/progress" class="btn btn-invert">Revisar</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">🗓️ Calendario</h5>
+                            <p class="card-text">Organiza tu calendario de reuniones, salidas y campamentos.</p>
+                        </div>
+                        <a href="modules/calendar" class="btn btn-invert">Abrir calendario</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+<?php require(TEMPL . "footer.php");?>
+
+<script>
+    const sloganElement = document.getElementById("slogan");
+    updateSlogan();
+</script>
+{% include "footer.html" %}

@@ -1,0 +1,115 @@
+:root {
+  /* Branch colors */
+  --cast: #d9772b;
+  --lob: #d4a017;
+  --rang: #00747c;
+  --pion: #c0392b;
+  --rut: #3fa34d;
+  /* Web Colors */
+  --color1: #f5ecddff;
+  --color2: #253c4cff;
+  --color3: #7d5b3eff;
+  --color4: #3c5a6eff;
+  --color5: #a64e2aff;
+  --color6: #e8b86bff;
+  /* Logo color */
+  --logo: #ba9356;
+  --logo-inv: #456ca9;
+}
+/* Global */
+a {
+  text-decoration: none;
+}
+
+/* Fonts */
+@font-face {
+  font-family: "CascadiaCode";
+  src: url("{% static 'fonts/CascadiaCode.ttf' %}");
+  font-weight: bold;
+}
+/* Logo animation */
+@keyframes rotateIn {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(10deg);
+  }
+}
+@keyframes rotateOut {
+  from {
+    transform: rotate(10deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+/* Fuente */
+.cascadiaCode {
+  font-family: "CascadiaCode";
+}
+/* Logo */
+.logo {
+  font-size: 40px;
+  color: var(--logo);
+}
+.logo:hover {
+  color: var(--logo-inv);
+}
+.logo:hover svg {
+  animation: rotateIn 0.5s forwards;
+}
+.logo:not(:hover) svg {
+  animation: rotateOut 0.5s forwards;
+}
+/* Barra de navegación */
+.navbar {
+  background-color: var(--color1);
+}
+/* Cards de main */
+.card-body{
+  min-height: 125px;
+}
+/* Botones de las cards de Main */
+.bg-invert {
+  background-color: var(--logo-inv);
+}
+.btn-invert {
+  background-color: var(--logo-inv);
+  color: #ffffff;
+  margin: 0px 100px 10px 100px;
+}
+.btn-invert:hover {
+  background-color: var(--logo);
+  color: #ffffff;
+}
+/* ofcanvas */
+.userIcon{
+  color: var(--color2);
+}
+
+/* nav */
+.nav-tabs {
+  border-color: var(--color4);
+}
+.nav-tabs .nav-link{
+  color: var(--logo);
+}
+.nav-tabs .nav-link:hover{
+  color: var(--color4);
+  background-color: var(--color6);
+  border-color: var(--color4);
+}
+.nav-tabs .nav-link.active {
+  color: var(--color4);
+  background-color: var(--color1);
+  border-color: var(--color4) var(--color4) transparent;
+}
+
+.dropdown-menu {
+  background-color: var(--color1);
+  border-color: transparent var(--color4);
+}
+.dropdown-menu .dropdown-item:hover {
+  background-color: var(--color6);
+}
